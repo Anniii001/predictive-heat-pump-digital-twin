@@ -1,0 +1,18 @@
+```gitignore
+# Python & Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# RL Training Logs & Heavy Checkpoints
+runs/*/logs/
+runs/*/checkpoints/
+*.tfevents*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
