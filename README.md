@@ -79,7 +79,7 @@ Conventional heat pumps rely on static outdoor-temperature heating curves that i
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/](https://github.com/)Anniii001/predictive-heat-pump-digital-twin.git
+git clone [https://github.com/](https://github.com/)AniketSherigar/predictive-heat-pump-digital-twin.git
 cd predictive-heat-pump-digital-twin
 
 # 2. Create a virtual environment and install dependencies
